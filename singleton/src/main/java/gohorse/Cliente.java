@@ -5,6 +5,7 @@ public class Cliente {
     public static void main(String[] args) {
         // ----------------------------------------------------------------
         System.out.println("cliente 1...");
+        classe_tal.getinstance()
         GerenciadorConexao db1 = new GerenciadorConexao("jdbc:mysql://servidor1/db");
         db1.executarQuery("SELECT * FROM usuarios");
 
