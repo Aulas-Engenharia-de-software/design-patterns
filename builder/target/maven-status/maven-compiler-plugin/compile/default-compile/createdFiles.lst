@@ -1,2 +1,6 @@
 gohorse\Cliente.class
+designpattern\builder\Diretor.class
 gohorse\RelatorioConfig.class
+designpattern\builder\Produto.class
+designpattern\builder\ClienteBuilder.class
+designpattern\builder\ProdutoBuilder.class
