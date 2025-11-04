@@ -1,0 +1,12 @@
+gohorse\ServicoMetricas.class
+designpattern\observer\UsuarioSubject.class
+gohorse\ServicoEmail.class
+designpattern\observer\LogObserver.class
+gohorse\Cliente.class
+gohorse\ServicoUsuario.class
+designpattern\observer\EmailObserver.class
+gohorse\ServicoLog.class
+designpattern\ClienteObserver.class
+designpattern\observer\MetricasObserver.class
+designpattern\observer\Observer.class
+designpattern\observer\Subject.class
