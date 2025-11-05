@@ -1,0 +1,5 @@
+gohorse\Cliente.class
+gohorse\aplicacaomoderna\INovoGatewayPagamento.class
+gohorse\aplicacaomoderna\GatewayPagamentoModerno.class
+gohorse\aplicacaolegada\ServicoPagamento.class
+gohorse\aplicacaolegada\ApiPagamentoLegado.class
