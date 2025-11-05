@@ -1,0 +1,6 @@
+gohorse\Cliente.class
+gohorse\INotificacao.class
+gohorse\NotificacaoEmail.class
+gohorse\ServicoNotificacao.class
+gohorse\NotificacaoSMS.class
+gohorse\NotificacaoPush.class
